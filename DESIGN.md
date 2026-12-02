@@ -32,7 +32,8 @@ Themes: `tokyonight` for the cards, `radical` for the trophies.
 ## Images
 
 `assets/banner.jpg` is Sam's photo from the Gastech 2026 Future Leaders
-programme, mirrored at Sam's request. Everything to the right of Sam is
-blurred and darkened so only Sam stands out, and the name and tagline (Poppins
-Bold) sit over that blurred area. `assets/about.jpg` is an original
+programme, mirrored at Sam's request and framed from head to badge. The two
+people to the right of Sam get a gradual, depth-of-field style blur (stronger
+further from Sam) with light darkening, so Sam stands out, and the name and
+tagline (Poppins Bold) sit over that blurred area. `assets/about.jpg` is an original
 illustration generated with Higgsfield (Nano Banana 2) for this profile.
