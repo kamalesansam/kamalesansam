@@ -31,6 +31,7 @@ Themes: `tokyonight` for the cards, `radical` for the trophies.
 
 ## Images
 
-`assets/banner.jpg` and `assets/about.jpg` are original illustrations generated
-with Higgsfield (Nano Banana 2) for this profile, with the name and tagline set
-in Poppins Bold.
+`assets/banner.jpg` is Sam's photo from the Gastech 2026 Future Leaders
+programme, mirrored at Sam's request, with the name and tagline set in Poppins
+Bold in the dark area at the top right. `assets/about.jpg` is an original
+illustration generated with Higgsfield (Nano Banana 2) for this profile.
